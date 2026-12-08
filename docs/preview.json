@@ -1,0 +1,1 @@
+{"cmd":"bash -c 'trap \"kill \\$(jobs -p) 2>/dev/null\" EXIT; trap \"exit\" INT TERM; (cd backend && DJANGO_DEBUG=1 exec ./venv/bin/python manage.py runserver 127.0.0.1:8000 --noreload) & (cd frontend && exec ./node_modules/.bin/next start -H 127.0.0.1 -p PORT) & wait'","path":"/","wait":20}

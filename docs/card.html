@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Expense Splitter</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{margin:0;background:#0d1117}
+.card{width:1200px;height:630px;overflow:hidden;padding:56px 64px 40px;display:flex;flex-direction:column;background:#0d1117;color:#e6edf3;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1{font-size:60px;letter-spacing:-1.5px;line-height:1.1}
+.desc{font-size:25px;color:#9da7b3;margin-top:12px}
+.pills{display:flex;gap:10px;margin-top:22px}
+.pills span{font-size:16px;padding:6px 14px;border:1px solid #30363d;border-radius:99px;color:#c9d1d9;background:#161b22}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px}
+.box{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:20px 24px;height:128px}
+h2{font-size:21px;color:#56d4a0;margin-bottom:8px}
+p{font-size:18px;line-height:1.45;color:#b4bec9}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:16px;color:#e6edf3}
+footer{margin-top:auto;font-size:18px;color:#7d8590}
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Expense Splitter</h1>
+  <div class="desc">Group expenses, settled with as few transfers as possible.</div>
+  <div class="pills"><span>Django 5.2</span><span>Django REST Framework</span><span>SQLite</span><span>Next.js 16</span><span>React 19</span><span>TypeScript</span></div>
+  <div class="grid">
+    <div class="box"><h2>Exact debt simplification</h2><p>Bitmask DP finds the most zero-sum groups for up to 16 people; greedy matching beyond that.</p></div>
+    <div class="box"><h2>3 transfers, not 4</h2><p>Balances <code>+6 +4 −3 −3 −4</code>: plain greedy needs 4 payments, the partition needs 3.</p></div>
+    <div class="box"><h2>No lost cents</h2><p>Integer cents and largest-remainder allocation for equal, percentage and share splits.</p></div>
+    <div class="box"><h2>Checked against brute force</h2><p>300 random cases compare transfer counts with an exhaustive search. 15 backend tests.</p></div>
+  </div>
+  <footer>github.com/Prathamesh0923</footer>
+</div>
+</body>
+</html>
